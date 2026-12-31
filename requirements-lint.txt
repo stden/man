@@ -1,0 +1,5 @@
+actionlint-py==1.7.12.25
+pymarkdownlnt==0.9.43
+pymorphy3==2.0.6
+pymorphy3-dicts-ru==2.4.417150.4580142
+ruff==0.17.8

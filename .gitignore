@@ -1,0 +1,6 @@
+/.lake/
+/.venv/
+__pycache__/
+/.ruff_cache/
+*.pdf
+*.[pP][dD][fF]
